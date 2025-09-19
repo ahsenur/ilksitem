@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ekran genişliği cihazin ekran genişliğine göre ayarlanir ve başlangıçta ölçek 100%'dür-->
+    <title>Ahsen:)</title>
+    <link rel="icon" href="icon normal.jpg"><!-- site simgesi -->
+    <link rel="stylesheet" href="sonhal.css"><!-- css dosyasi -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet"><!-- Google fontu -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"><!--font-awesomeikon stillerini içeren css dosyasi-->
+</head>
+<body>
+    <header><!-- üst kısım -->
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-text">Ahsen</span>
+                <i class="fas fa-heart"></i><!-- kalp simgesi -->
+            </div>
+            <button class="menu-button" onclick="toggleMenu()"><!-- menü butonu -->
+                <i class="fas fa-bars"></i>
+            </button>
+        <div class="nav-links" id="nav-menu">
+                <ul>
+                    <li><a href="#home">Ana Sayfa</a></li>
+                    <li><a href="#about">Hakkımda</a></li>
+                    <li><a href="#projects">Projeler</a></li>
+                    <li><a href="#skills">Yetenekler</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>    
+    <section id="home" class="hero"><!-- ana sayfa -->
+        <div class="sparkles left"></div><!-- sol üstteki parlayan simgeler -->
+        <div class="hero-content">
+            <span class="greeting">Öğrenme yolculuğuma hoş geldiniz</span>
+            <h1>Merhaba, ben Ahsen</h1>
+            <h2>Web Geliştirici Adayı</h2>
+            <p>Kodlamayı öğreniyor ve ilk web projelerimi heyecanla oluşturuyorum</p>
+        </div>
+        <div class="sparkles right"></div>
+    </section>    <section id="about" class="about">
+        <h2 class="section-title">Hakkımda <i class="fas fa-heart"></i></h2>
+        <div class="about-content">
+            <div class="profile-image">
+                <img src="icon normal.jpg" alt="temsili fotoğraf" >
+                <div class="profile-decorations">
+                    <i class="fas fa-heart"></i><!-- kalp simgesi -->
+                    <i class="fas fa-code"></i><!-- kod simgesi -->
+                    <i class="fas fa-star"></i><!-- yıldız simgesi -->
+                </div>
+            </div>
+            <div class="about-text">
+                <h3>Ben Kimim?</h3>
+                <p>Merhaba! Ben web geliştirme öğrenmeye yeni başlayan hevesli bir yazılımcı adayıyım. Bu site benim ilk projem ve kodlama dünyasını keşfetmeye çok heyecanlıyım!</p>
+                
+                <h3>Neler Öğreniyorum <i class="fas fa-laptop-code"></i></h3><!-- bilgisayar simgesi -->
+                <div class="learning-items">
+                    <div class="learning-item">
+                        <i class="fas fa-html5"></i><!-- html simgesi -->
+                        <span>HTML</span>
+                    </div>
+                    <div class="learning-item">
+                        <i class="fas fa-css3-alt"></i><!-- css simgesi -->
+                        <span>CSS</span>
+                    </div>
+                    <div class="learning-item">
+                        <i class="fab fa-js"></i><!-- js simgesi -->
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="learning-item">
+                        <i class="fas fa-code-branch"></i><!-- branch simgesi -->
+                        <span>Git</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>    
+    <section id="projects" class="projects">
+        <h2 class="section-title">Projelerim</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>İlk Web Sayfam</h3>
+                <p>Temel HTML ve CSS kullanarak kendim ve hobilerim hakkında basit bir web sayfası.</p>
+            </div>
+            <div class="project-card">
+                <h3>Portfolyo Sitesi</h3>
+                <p>Bu website web geliştirmeyi öğrenirken yaptığım mevcut projem.</p>
+            </div>
+            <div class="project-card">
+                <h3>Çok Yakında!</h3>
+                <p>Öğrenmeye devam ederken yeni projeme başlamak için heyecanlıyım.</p>
+            </div>
+        </div>
+    </section>    
+    <section id="skills" class="skills">
+        <h2 class="section-title">Yeteneklerim</h2>
+        <div class="skills-container">           
+             <div class="skill-category">
+                <h3><i class="fas fa-code"></i> Web Geliştirme</h3> <!-- kod simgesi -->  
+                <div class="skill-item">                    
+                    <div class="skill-info">
+                        <span class="skill-name">HTML5</span>
+                        <span class="skill-percentage">40%</span>
+                    </div>
+                </div>
+                <div class="skill-item">                    
+                    <div class="skill-info">
+                        <span class="skill-name">CSS3</span>
+                        <span class="skill-percentage">30%</span>
+                    </div>
+                </div>
+                <div class="skill-item">                   
+                     <div class="skill-info">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-percentage">20%</span>
+                    </div>
+                </div>
+            </div>              
+            <div class="skill-category">
+                <h3><i class="fas fa-tools"></i> Araçlar</h3><!-- araç simgesi -->
+                <div class="skill-item">                    
+                    <div class="skill-info">
+                        <span class="skill-name">VS Code</span>
+                        <span class="skill-percentage">50%</span>
+                    </div>
+                </div>
+                <div class="skill-item">                    
+                    <div class="skill-info">
+                        <span class="skill-name">Git Temelleri</span>
+                        <span class="skill-percentage">35%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>    <footer>
+        <div class="social-links">
+                <a href="https://wa.me/+905304691156" target="_blank"><i class="fab fa-whatsapp"></i></a><!-- whatsapp simgesi -->
+                <a href="https://github.com/ahsenur" target="_blank"><i class="fab fa-github"></i></a><!-- github simgesi -->
+                <a href="https://www.snapchat.com/add/ahsenmerve44" target="_blank"><i class="fab fa-snapchat"></i></a><!-- snapchat simgesi -->
+        </div>
+        <br>
+        <p>&copy; 2025 Ahsen. Tüm hakları saklıdır.</p>
+    </footer>
+
+  <div id="explosion-effect"></div>
+<button id="theme-toggle">Tema Rengini Değiştir</button>
+    <script src="sonhal.js"></script><!-- js dosyasi -->
+</body>
+</html>
